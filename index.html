@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основи соціології</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2f7, #d9e2ec);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1f2a38;
+            color: white;
+            padding: 40px 15px;
+            text-align: center;
+            animation: fadeDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 0.8s ease forwards;
+        }
+
+        section:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        section:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        section:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        section:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        section:nth-child(5) {
+            animation-delay: 1s;
+        }
+
+        section:nth-child(6) {
+            animation-delay: 1.2s;
+        }
+
+        section:nth-child(7) {
+            animation-delay: 1.4s;
+        }
+
+        section:nth-child(8) {
+            animation-delay: 1.6s;
+        }
+
+        h2 {
+            margin-bottom: 12px;
+            color: #1f2a38;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1f2a38;
+            color: white;
+            margin-top: 40px;
+            animation: fadeUp 1.5s ease;
+        }
+
+        /* Анімації */
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Адаптив */
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 18px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 18px;
+            }
+
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Основи соціології</h1>
+        <p>Навчальний матеріал</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Місце соціології у системі сучасних наук</h2>
+            <p>Соціологія посідає центральне місце серед суспільних наук. Вона є фундаментальною наукою, оскільки вивчає
+                суспільство як цілісну систему. Соціологія тісно взаємодіє з історією, психологією, економікою та
+                політологією, часто виступаючи для них теоретичною базою для розуміння соціальних закономірностей.</p>
+        </section>
+
+        <section>
+            <h2>Предмет і об’єкт соціології та їх відмінність</h2>
+            <p><strong>Об'єкт:</strong> суспільство, його елементи та процеси, що в ньому відбуваються.</p>
+            <p><strong>Предмет:</strong> соціальні відносини, закономірності розвитку та функціонування соціальних
+                спільнот та інститутів.</p>
+            <p><strong>Відмінність:</strong> об'єкт — це широке поле дослідження, а предмет — конкретний аспект вивчення
+                саме соціологією.</p>
+        </section>
+
+        <section>
+            <h2>Поняття «соціальне»</h2>
+            <p>Соціальне — це сукупність властивостей і особливостей суспільних відносин, які виникають під час спільної
+                діяльності людей у конкретних умовах. Це все, що стосується взаємодії людей та їхнього співіснування в
+                суспільстві.</p>
+        </section>
+
+        <section>
+            <h2>Структура соціологічного знання</h2>
+            <ul>
+                <li>Загальносоціологічні теорії</li>
+                <li>Спеціальні та галузеві теорії</li>
+                <li>Емпіричні дослідження</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Макросоціологія та мікросоціологія</h2>
+            <p><strong>Макросоціологія</strong> вивчає великі соціальні структури: держави, класи, нації та глобальні
+                процеси.</p>
+            <p><strong>Мікросоціологія</strong> досліджує повсякденну поведінку людей та їхню взаємодію в малих групах.
+            </p>
+        </section>
+
+        <section>
+            <h2>Основні функції соціології</h2>
+            <ul>
+                <li>Пізнавальна</li>
+                <li>Прикладна</li>
+                <li>Прогностична</li>
+                <li>Критична</li>
+                <li>Виховна</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Значення соціології для сучасної людини</h2>
+            <p>Соціологія допомагає людині краще розуміти своє місце в суспільстві, критично оцінювати інформацію,
+                розуміти причини конфліктів та ефективніше взаємодіяти з іншими людьми.</p>
+        </section>
+
+        <section>
+            <h2>Актуальність соціології сьогодні</h2>
+            <p>Значення соціології зростає через швидкі соціальні зміни, цифровізацію, глобалізацію та ускладнення
+                суспільних процесів. Вона допомагає приймати науково обґрунтовані рішення у політиці, бізнесі та
+                управлінні.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Навчальний сайт з соціології
+    </footer>
+
+</body>
+
+</html>
